@@ -25,3 +25,15 @@ print(f"The CPU Count on this device is: {cpu_count}")
 print(f"Your current Directory path is: {current_directory}")
 print(f"Here's the Disk Usage Info: {disk_info}")
 print(f"Current Date and Time: {current_date_time}")
+
+#import os, platform, socket, shutil
+#from datetime import datetime
+#from pathlib import Path
+
+#now = datetime.now()
+
+#print(f"The name of this device is {socket.gethostname()}. It's running on a {platform.system()} operating system. The CPU on this device has {os.cpu_count()} cores.\n")
+#print(f"The current Python version on this device is {platform.python_version()} and the current directory path is {Path.cwd()}\n")
+#print(f"The current disk usage info: {shutil.disk_usage("/")}\n")
+#print(f"Current date and time: {now.strftime("%B %d, %Y @ %H:%M:%S")}\n")
+
